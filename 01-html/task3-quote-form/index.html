@@ -14,26 +14,25 @@
       <p>
         <label for="firstname">First Name:</label>
         <input type="text" id="firstname" name="firstname" required placeholder="John"/>
-        <button type="submit">Send</button>
       </p>
       <p>
         <label for="lastname">Last Name:</label>
         <input type="text" id="lastname" name="lastname" required placeholder="Doe"/>
-        <button type="submit">Send</button>
       </p>
       <p>
         <label for="email">Email:</label>
         <input type="email" id="email" name="email" required placeholder="yourname@example.com" />
-        <button type="submit">Send</button>
       </p>
       <p>
         <label for="telephone">Telephone Number:</label>
         <input type="tel" id="telephone" name="telephone" required />
-        <button type="submit">Send</button>
       </p>
-    </form>
+      <p>
+        <label for="startdate">Preferred Start Date:</label>
+        <input type="date" id="startdate" name="startdate" />
+      </p>
     <p>
-      <label for="Service">Service</label>
+      <label for="service">Service</label>
       <select name="service" id="service">
       <option value="">Select a service</option>
       <option value="ecommerce">Ecommerce</option>
@@ -53,12 +52,14 @@
       </p>
     </fieldset>
     <p>
-      <input type="checkbox" id="agree" name="agree" />
+      <input type="checkbox" id="agree" name="agree" value="yes" />
       <label for="agree">I agree to be contacted</label >
     </p>
     <p>
       <label for="message">Message:</label>
       <textarea id="message" name="message" rows="4" cols="50" placeholder="Type in your message..."></textarea>
     </p>
+    <button type="submit">Send</button>
+    </form>
   </body>
 </html>
