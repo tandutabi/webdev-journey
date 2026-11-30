@@ -13,11 +13,11 @@
     <form method="get">
       <p>
         <label for="firstname">First Name:</label>
-        <input type="text" id="firstname" name="firstname" required placeholder="John"/>
+        <input type="text" id="firstname" name="firstname" required placeholder="First Name"/>
       </p>
       <p>
         <label for="lastname">Last Name:</label>
-        <input type="text" id="lastname" name="lastname" required placeholder="Doe"/>
+        <input type="text" id="lastname" name="lastname" required placeholder="Last Name"/>
       </p>
       <p>
         <label for="email">Email:</label>
@@ -25,41 +25,41 @@
       </p>
       <p>
         <label for="telephone">Telephone Number:</label>
-        <input type="tel" id="telephone" name="telephone" required />
+        <input type="tel" id="telephone" name="telephone" required placeholder="123-456-7890" />
       </p>
       <p>
         <label for="startdate">Preferred Start Date:</label>
         <input type="date" id="startdate" name="startdate" />
       </p>
-    <p>
-      <label for="service">Service</label>
-      <select name="service" id="service">
-      <option value="">Select a service</option>
-      <option value="ecommerce">Ecommerce</option>
-      <option value="tracking">Tracking</option>
-      <option value="refund">Refund</option>
-      </select>
-    </p>
+      <p>
+        <label for="service">Service</label>
+        <select name="service" id="service">
+        <option value="">Select a service</option>
+        <option value="ecommerce">ecommerce</option>
+        <option value="tracking">tracking</option>
+        <option value="refund">refund</option>
+        </select>
+      </p>
     <fieldset>
       <legend>Project Size</legend>
+        <p>
+          <input type="radio" id="small" name="size" value="small" />
+          <label for="small">Small</label>
+        </p>
+        <p>
+          <input type="radio" id="large" name="size" value="large" />
+         <label for="large">Large</label>
+        </p>
+      </fieldset>
       <p>
-        <input type="radio" id="small" name="size" value="small" />
-        <label for="small">Small</label>
+        <input type="checkbox" id="agree" name="agree" value="yes" />
+        <label for="agree">I agree to be contacted</label >
       </p>
       <p>
-        <input type="radio" id="large" name="size" value="large" />
-        <label for="large">Large</label>
+        <label for="message">Message:</label>
+        <textarea id="message" name="message" rows="4" cols="50" placeholder="Type in your message..."></textarea>
       </p>
-    </fieldset>
-    <p>
-      <input type="checkbox" id="agree" name="agree" value="yes" />
-      <label for="agree">I agree to be contacted</label >
-    </p>
-    <p>
-      <label for="message">Message:</label>
-      <textarea id="message" name="message" rows="4" cols="50" placeholder="Type in your message..."></textarea>
-    </p>
-    <button type="submit">Send</button>
-    </form>
+      <button type="submit">Send</button>
+      </form>
   </body>
 </html>
