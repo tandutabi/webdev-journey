@@ -1,0 +1,51 @@
+body {
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #1a1a1a;
+  background-color: #f4f6f8;
+}
+h1, h2 {
+  color: #0b2545;
+}
+a {
+  color: #0b2545;
+}
+a:hover {
+  color: #b34f00;
+}
+footer {
+  background-color: #0b2545;
+  color: #ffffff;
+  text-align: center;
+  padding: 16px;
+}
+table {
+  border-collapse: collapse;
+}
+th, td {
+  border: 1px solid #c0c0c0;
+  padding: 8px;
+}
+th {
+  background-color: #0b2545;
+  color: #ffffff;
+}
+header {
+  border-bottom: 4px solid #ff7a00;
+}
+button {
+  background-color: #ff7a00;
+  color: #0b2545;
+  border: none;
+  padding: 8px 16px;
+  font-weight: bold;
+}
+.company-name {
+  font-size: 24px;
+  font-weight: bold;
+  color: #0b2545;
+}
+.footer-text {
+  font-size: 14px;
+}
