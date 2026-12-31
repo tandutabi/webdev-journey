@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shipping Quote</title>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <h1>Shipping Quote</h1>
+  <p>Enter the weight of your package (kg):</p>
+  <input type="number" id="weight" placeholder="Weight (kg)">
+  <p>Enter the distance to be shipped (km):</p>
+  <input type="number" id="distance" placeholder="Distance (km)">
+  <p>Is this an express shipment?</p>
+  <input type="checkbox" id="isExpress">
+  <label for="isExpress">Yes</label>
+  <br>
+  <button onclick="calculateShipping()">Calculate Shipping Cost</button>
+  <p id="result"></p>
+</body>
+</html>
