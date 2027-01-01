@@ -1,5 +1,5 @@
 const weightKg = 40;
-const distanceKm = 500;
+const distanceKm = 200;
 const isExpress = true;
 let rate;
 const baseFee = 5; // Base fee for shipping
